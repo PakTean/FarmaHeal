@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+    <!-- Background -->
+    <rect width="400" height="400" fill="#f8fafc"/>
+    
+    <!-- Outer glow/circle -->
+    <circle cx="200" cy="190" r="110" fill="#e0f2fe" opacity="0.6"/>
+    
+    <!-- Medicine Bottle -->
+    <path d="M160 270 L240 270 C250 270 260 260 260 250 L260 160 C260 150 250 140 240 140 L160 140 C150 140 140 150 140 160 L140 250 C140 260 150 270 160 270 Z" fill="#ffffff" stroke="#0ea5e9" stroke-width="12" stroke-linejoin="round"/>
+    
+    <!-- Bottle Neck -->
+    <path d="M170 140 L230 140 L230 120 L170 120 Z" fill="#ffffff" stroke="#0ea5e9" stroke-width="12" stroke-linejoin="round"/>
+    
+    <!-- Bottle Cap -->
+    <path d="M165 120 L235 120 C240 120 245 115 245 110 L245 90 C245 85 240 80 235 80 L165 80 C160 80 155 85 155 90 L155 110 C155 115 160 120 165 120 Z" fill="#0ea5e9"/>
+    
+    <!-- Cross on Bottle -->
+    <path d="M185 205 L215 205 M200 190 L200 220" stroke="#0ea5e9" stroke-width="14" stroke-linecap="round"/>
+    
+    <!-- Small Pill 1 -->
+    <g transform="translate(110, 240) rotate(-30)">
+        <rect x="-15" y="-30" width="30" height="60" rx="15" fill="#ffffff" stroke="#f97316" stroke-width="8"/>
+        <line x1="-15" y1="0" x2="15" y2="0" stroke="#f97316" stroke-width="8"/>
+    </g>
+    
+    <!-- Small Pill 2 -->
+    <g transform="translate(290, 210) rotate(45)">
+        <rect x="-15" y="-30" width="30" height="60" rx="15" fill="#f97316"/>
+        <path d="M-15 0 L15 0 L15 15 C15 23 -15 23 -15 15 Z" fill="#ffffff"/>
+    </g>
+
+    <!-- Sparkles -->
+    <path d="M100 130 L105 115 L120 110 L105 105 L100 90 L95 105 L80 110 L95 115 Z" fill="#facc15"/>
+    <path d="M280 110 L283 100 L293 97 L283 94 L280 84 L277 94 L267 97 L277 100 Z" fill="#facc15"/>
+
+    <!-- Text -->
+    <text x="200" y="340" font-family="'Inter', sans-serif, Arial" font-weight="bold" font-size="20" fill="#94a3b8" text-anchor="middle" letter-spacing="1">OBAT &amp; VITAMIN</text>
+</svg>
